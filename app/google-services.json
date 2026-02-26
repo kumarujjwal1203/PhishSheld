@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "96068029693",
+    "project_id": "phishshield-3e5d7",
+    "storage_bucket": "phishshield-3e5d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:96068029693:android:a95768181792cf2c010294",
+        "android_client_info": {
+          "package_name": "com.phishshield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeClN9tBFXcBcHe0qb8lzjgmRT6XixX1k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
